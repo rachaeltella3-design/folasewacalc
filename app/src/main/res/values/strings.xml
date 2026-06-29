@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="btn_square">x²</string>
+    <string name="btn_inv">1/x</string>
+    <string name="btn_abs">|x|</string>
+    <string name="btn_div">÷</string>
+</resources>

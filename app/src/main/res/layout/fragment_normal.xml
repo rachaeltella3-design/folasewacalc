@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white_bg"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvExpression"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:textSize="20sp"
+        android:textColor="@color/black_text"
+        android:paddingBottom="4dp"
+        android:minHeight="30dp"/>
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:textSize="48sp"
+        android:textColor="@color/black_text"
+        android:text="0"
+        android:paddingBottom="16dp"
+        android:minHeight="60dp"/>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="4"
+        android:rowCount="5">
+
+        <Button android:text="AC"  style="@style/BlueButton" android:id="@+id/btnAC"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="+/-" style="@style/GrayButton" android:id="@+id/btnNeg"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="%"   style="@style/GrayButton" android:id="@+id/btnPercent"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="÷"  style="@style/BlueButton" android:id="@+id/btnDiv"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <Button android:text="7" style="@style/GrayButton" android:id="@+id/btn7"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="8" style="@style/GrayButton" android:id="@+id/btn8"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="9" style="@style/GrayButton" android:id="@+id/btn9"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="×" style="@style/BlueButton" android:id="@+id/btnMul"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <Button android:text="4" style="@style/GrayButton" android:id="@+id/btn4"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="5" style="@style/GrayButton" android:id="@+id/btn5"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="6" style="@style/GrayButton" android:id="@+id/btn6"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="-" style="@style/BlueButton" android:id="@+id/btnSub"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <Button android:text="1" style="@style/GrayButton" android:id="@+id/btn1"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="2" style="@style/GrayButton" android:id="@+id/btn2"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="3" style="@style/GrayButton" android:id="@+id/btn3"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="+" style="@style/BlueButton" android:id="@+id/btnAdd"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <Button android:text="0" style="@style/GrayButton" android:id="@+id/btn0"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="2" android:layout_rowWeight="1"
+            android:layout_columnSpan="2" android:layout_gravity="fill"/>
+        <Button android:text="." style="@style/GrayButton" android:id="@+id/btnDot"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:text="=" style="@style/BlueButton" android:id="@+id/btnEqual"
+            android:layout_width="0dp" android:layout_height="0dp"
+            android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+    </GridLayout>
+
+</LinearLayout>
